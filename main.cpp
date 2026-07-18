@@ -7,6 +7,7 @@ int main()
 {
 
   StudentManager manager;
+  manager.loadFromFile();
 
   int choice;
   do
@@ -15,8 +16,9 @@ int main()
     cout << "Enter "<< "1" << " to Add Student\n";
     cout << "Enter "<< "2" << " to Display Students\n";
     cout << "Enter "<< "3" << " to Search Student\n";
-    cout << "Enter "<< "4" << " to Delete Student\n";
-    cout << "Enter "<< "5" << " to Exit\n";
+    cout << "Enter "<< "4" << " to Update Student\n";
+    cout << "Enter "<< "5" << " to Delete Student\n";
+    cout << "Enter "<< "6"<< " to Exit\n";
 
     cout << "\nEnter your choice: ";
     cin >> choice;
@@ -37,10 +39,14 @@ int main()
       break;
 
     case 4:
-      manager.deleteStudent();
+      manager.updateStudent();
       break;
 
     case 5:
+      manager.deleteStudent();
+      break;
+
+    case 6:
       cout<<"Thanks for using the program";
       break;
     
@@ -48,7 +54,7 @@ int main()
     cout<<"Invalid input!!";
       break;
     }
-  } while (choice != 5);
+  } while (choice != 6);
 
   return 0;
 }

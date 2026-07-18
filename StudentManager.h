@@ -16,6 +16,10 @@ public:
   void displayStudents();
   void searchStudent();
   void deleteStudent();
+  void updateStudent();
+  
+  void saveToFile();
+  void loadFromFile();
 };
 
 #endif
