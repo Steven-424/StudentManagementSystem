@@ -71,6 +71,29 @@ g++ main.cpp Student.cpp StudentManager.cpp -o StudentManagementSystem
 
 ---
 
+## 📸 Screenshots
+
+### Main Menu
+
+![Main Menu](images/menu.png)
+
+### Add Student
+
+![Add Student](images/add-student.png)
+
+### Display Students
+
+![Display Students](images/display.png)
+
+### Update Student
+
+![Update Student](images/update.png)
+
+### Project Structure
+
+![Project Structure](images/project-structure.png)
+
+
 ## 👨‍💻 Author
 
 Steven C Saji
